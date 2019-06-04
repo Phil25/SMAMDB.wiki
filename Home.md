@@ -2,10 +2,10 @@ Welcome to SMAMDB wiki!
 
 # FAQ
 
-* [What is SMAMDB?](https://github.com/Phil25/SMAMDB/wiki/Home/#what-is-smamdb)
-* [I've made a plugin/extension, how can I submit it?](https://github.com/Phil25/SMAMDB/wiki/Home/#ive-made-a-pluginextension-how-can-i-submit-it)
-* [Is SMAM required to use SMAMDB?](https://github.com/Phil25/SMAMDB/wiki/Home/#is-smam-required-to-use-smamdb)
-* [How does SMAMDB provide SMAM with information?](https://github.com/Phil25/SMAMDB/wiki/Home/#how-does-smamdb-provide-smam-with-information)
+* [What is SMAMDB?](#what-is-smamdb)
+* [I've made a plugin/extension, how can I submit it?](#ive-made-a-pluginextension-how-can-i-submit-it)
+* [Is SMAM required to use SMAMDB?](#is-smam-required-to-use-smamdb)
+* [How does SMAMDB provide SMAM with information?](#how-does-smamdb-provide-smam-with-information)
 
 #### What is SMAMDB?
 SourceMod Addon Manager Database is a complimentary webapp for [SourceMod Addon Manager](https://github.com/Phil25/SMAM/). SMAM contacts SMAMDB in order to retrieve information about how to download and install a plugin. SMAMDB itself does not host any files, only text which SMAM parses.
