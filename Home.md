@@ -13,7 +13,7 @@ SourceMod Addon Manager Database is a complimentary webapp for [SourceMod Addon 
 #### I've made a plugin/extension, how can I submit it?
 You can submit a request it here **TODO**. Please note that your request will have to be reviewed first which might take time.
 
-#### Is SMAM required to use SMAMDB?
+#### Must SMAM use SMAMDB?
 SMAMDB is nothing more than the standard database of information for SMAM. Users may point SMAM to any other webserver which responds to its requests in the same way.
 
 #### How does SMAMDB provide SMAM with information?
