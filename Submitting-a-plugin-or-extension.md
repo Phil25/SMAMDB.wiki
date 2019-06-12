@@ -4,25 +4,25 @@
 
 Anyone can submit a request to have their plugin/extension added here **TODO**.
 
-## Selecting Base URL
+# Selecting Base URL
 Base URL is the URL that is automatically searched by SMAM for the specified files (unless the filename itself is a link).
 
-#### Files are on AlliedModders
+## Files are on AlliedModders
 Use the forum post URL only, it's smaller than the whole thread (though that works too). To get the post URL only, go to the OP post and look for the "#1" in the very top right corner. You can strip the URL of unnecessary things.
 
 *Example*: Thriller
 
-#### Files are on GitHub
+## Files are on GitHub
 You should use direct links to the specified files in the repository (as described later). What you can't directly link is your own attachments in the latest release section.
 
 For own attachments in latest release section use just the repository URL.
 
 *Example*: TF2Attributes
 
-#### Files are somewhere else
+## Files are somewhere else
 If URL is not recognized SMAM will attempt to construct the download link by simply appending the file name.
 
 *Example*: Updater
 
-#### Files are somewhere else and URL cannot be constructed
-In such case Base URL is not used and doesn't matter, make sure every filename is a link to where the file is downloaded (as described later). This also means that if the links updates, the one in the database will need to be updated manually, which is not the goal of using SMAM.
+## Files are somewhere else and URL cannot be constructed
+In such case Base URL is not used and doesn't matter, make sure every filename is a link to where the file is downloaded (as described later). This also means that if the file link updates, the one in the database will need to be updated manually, which is not the goal of using SMAM.
