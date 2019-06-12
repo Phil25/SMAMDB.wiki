@@ -6,6 +6,7 @@ name | defining case
 [Advanced Infinite Ammo](#advanced-infinite-ammo-) | Standard distribution on AlliedModders forums
 [AFK Manager](#afk-manager-) | Each file uses their own download URL
 [Funcommands X](#funcommands-x-) | File name includes a dynamic part, also is an archive
+[TF2Attributes](#tf2attributes-) | Distribution on GitHub and own download URL
 
 # Advanced Infinite Ammo [^](#table-of-contents)
 #### Base URL
@@ -43,3 +44,15 @@ Each file has their own download link already defined, which means **Base URL** 
 At this moment, attachment in the post of **Base URL** is named _funcommandsX_2.5.zip_. As you may have noticed the _2.5_ part is subject to change. `.*` is a regular expression which will match basically anything of any length. This might result in more than 1 result per expected attachment. If multiple results are detected, SMAM will treat them as having varying version number and will filter the one it thinks is highest. So `addon-.*` out of _addon-1.2_, _addon-1.2-5_, **_addon-1.4-2_**, _addon-1.3-99_ will pick the bold one.
 
 **Archives are assumed to have a valid directory structure inside.** _funcommandsX_2.5.zip_ will be downloaded and extracted preserving its structure at `(mod)/addons/sourcemod/`.
+
+# TF2Attributes [^](#table-of-contents)
+#### Base URL
+`https://github.com/FlaminSarge/tf2attributes/`
+
+#### Files
+```
+plugins/;tf2attributes.smx
+gamedata/;https://raw.githubusercontent.com/FlaminSarge/tf2attributes/master/tf2.attributes.txt
+```
+#### Explanation
+For GitHub distribution you should just define the download URL using githubusercontent (like second file). What you cannot directly define is your custom attachments of the latest release (not specifying the release tag). The first file, _tf2attributes.smx_, is the file attached by the author at `https://github.com/FlaminSarge/tf2attributes/releases/latest`. The second file is a direct download link, it's downloaded as the last part of the URL, _tf2.attributes.txt_, and placed in the `(mod)/addons/sourcemod/gamedata/` directory.
