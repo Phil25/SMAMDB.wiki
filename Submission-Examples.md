@@ -5,6 +5,7 @@ name | defining case
 -|-
 [Advanced Infinite Ammo](#advanced-infinite-ammo-) | Standard distribution on AlliedModders forums
 [AFK Manager](#afk-manager-) | Each file uses their own download URL
+[Funcommands X](#funcommands-x-) | File name includes a dynamic part, also is an archive
 
 # Advanced Infinite Ammo [^](#table-of-contents)
 #### Base URL
