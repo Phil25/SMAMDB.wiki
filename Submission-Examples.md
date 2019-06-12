@@ -1,12 +1,12 @@
 > These examples will only exhibit **Base URL** and **Files**, as the rest is self explanatory. For detailed explanation, see [this page](https://github.com/Phil25/SMAMDB/wiki/Submitting-a-plugin-or-extension).
 
-## Table of contents
-name | notes
+# Table of contents
+name | defining case
 -|-
 [Advanced Infinite Ammo](#advanced-infinite-ammo-) | Standard distribution on AlliedModders forums
 [AFK Manager](#afk-manager-) | Each file uses their own download URL
 
-## Advanced Infinite Ammo [^](#table-of-contents)
+# Advanced Infinite Ammo [^](#table-of-contents)
 #### Base URL
 
 `https://forums.alliedmods.net/showpost.php?p=1754217`
@@ -18,7 +18,7 @@ plugins/;AdvancedInfiniteAmmo.smx
 #### Explanation
 _AdvancedInfiniteAmmo.smx_ is found as attachment in the post linked by **Base URL**. It's downloaded and placed in `(mod)/addons/sourcemod/plugins/` directory.
 
-## AFK Manager [^](#table-of-contents)
+# AFK Manager [^](#table-of-contents)
 #### Base URL
 `https://forums.alliedmods.net/showpost.php?p=708265`
 
