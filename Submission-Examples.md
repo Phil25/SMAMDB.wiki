@@ -28,4 +28,4 @@ plugins/;http://afkmanager.dawgclan.net/plugins/afk_manager4.smx
 translations/;http://afkmanager.dawgclan.net/translations/afk_manager.phrases.txt
 ```
 #### Explanation
-Each file has their own download link already defined, which means **Base URL** will not be used for anything. First file will be downloaded as the name of the last part in its URL, namely afk_manager.smx, and placed in `(mod)/addons/sourcemod/plugins/` directory. Same thing will happen for the second file, except placed in `translations/`.
+Each file has their own download link already defined, which means **Base URL** will not be used for anything. First file will be downloaded as the name of the last part in its URL, namely _afk_manager.smx_, and placed in `(mod)/addons/sourcemod/plugins/` directory. Same thing will happen for the second file, except placed in `translations/`.
