@@ -29,3 +29,16 @@ translations/;http://afkmanager.dawgclan.net/translations/afk_manager.phrases.tx
 ```
 #### Explanation
 Each file has their own download link already defined, which means **Base URL** will not be used for anything. First file will be downloaded as the name of the last part in its URL, namely _afk_manager.smx_, and placed in `(mod)/addons/sourcemod/plugins/` directory. Same thing will happen for the second file, except placed in `translations/`.
+
+# Funcommands X [^](#table-of-contents)
+#### Base URL
+`https://forums.alliedmods.net/showpost.php?p=665771`
+
+#### Files
+```
+./;funcommandsX_.*.zip
+```
+#### Explanation
+At this moment, attachment in the post of **Base URL** is named _funcommandsX_2.5.zip_. As you may have noticed the _2.5_ part is subject to change. `.*` is a regular expression which will match basically anything of any length. This might result in more than 1 result per expected attachment. If multiple results are detected, SMAM will treat them as having varying version number and will filter the one it thinks is highest. So `addon-.*` out of _addon-1.2_, _addon-1.2-5_, **_addon-1.4-2_**, _addon-1.3-99_ will pick the bold one.
+
+**Archives are assumed to have a valid directory structure inside.** _funcommandsX_2.5.zip_ will be downloaded and extracted preserving its structure at `(mod)/addons/sourcemod/`.
