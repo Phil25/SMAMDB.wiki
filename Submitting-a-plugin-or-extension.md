@@ -14,7 +14,7 @@ Anyone can submit a request to have their plugin/extension added here **TODO**.
 * [Examples](#examples-)
 
 # Selecting Base URL [^](#table-of-contents)
-**Base URL** is the URL that is automatically searched by SMAM for the specified files (unless the filename itself is a link). SMAM can search for files through AlliedModders posts and GitHub releases, and uses generic ways to find files from on websites.
+**Base URL** is the URL that is automatically searched by SMAM for the specified files (unless the filename itself is a link). SMAM can search for files through AlliedModders posts and GitHub releases, and uses generic ways to find files on other websites.
 
 ## Files are on AlliedModders [^](#table-of-contents)
 Use the forum post URL only, it's smaller than the whole thread (though a thread works too). To get the post URL only, go to the OP post and look for the "#1" in the very top right corner. You can strip the URL of unnecessary parameters.
