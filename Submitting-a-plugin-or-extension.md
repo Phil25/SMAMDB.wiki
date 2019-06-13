@@ -29,7 +29,7 @@ In such case Base URL is not used and doesn't matter, make sure every filename i
 
 # Inputting Files
 A **File** is a combination of path and filename that effectively tell SMAM where to download and place a specific file constituting an addon. **Filename** may be treated in a different way depending on **Base URL**, it can for example refer to a post attachment, GitHub release file or be a whole valid URL on its own. Notes about **Files**:
-* Each input on a newline.
+* Input each on a newline.
 * Separate path and filename by semicolon (`;`).
 * Format: `(path)/;(file)` (for SM root: `./;(file)`).
 * Path is relative to `(mod)/addons/sourcemod/`.
