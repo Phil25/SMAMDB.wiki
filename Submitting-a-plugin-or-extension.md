@@ -18,22 +18,30 @@ Anyone can submit a request to have their plugin/extension added here **TODO**.
 ## Files are on AlliedModders [^](#table-of-contents)
 Use the forum post URL only, it's smaller than the whole thread (though a thread works too). To get the post URL only, go to the OP post and look for the "#1" in the very top right corner. You can strip the URL of unnecessary parameters.
 
-*Example*: Thriller
+#### Examples
+* [Advanced Infinite Ammo](https://github.com/Phil25/SMAMDB/wiki/Example-Submissions#advanced-infinite-ammo-)
+* [Funcommands X](https://github.com/Phil25/SMAMDB/wiki/Example-Submissions#funcommands-x-)
+* [Thriller](https://github.com/Phil25/SMAMDB/wiki/Example-Submissions#thriller-)
 
 ## Files are on GitHub [^](#table-of-contents)
 You should use direct links to the specified files in the repository (as described later). What you can't directly link is your own attachments in the latest release section.
 
 For own attachments in latest release section use just the repository URL.
 
-*Example*: TF2Attributes
+#### Examples
+* [TF2Attributes](https://github.com/Phil25/SMAMDB/wiki/Example-Submissions#tf2attributes-)
 
 ## Files are somewhere else [^](#table-of-contents)
 If URL is not recognized SMAM will attempt to construct the download link by simply appending the file name.
 
-*Example*: Updater
+#### Examples
+* [Updater](https://github.com/Phil25/SMAMDB/wiki/Example-Submissions#updater-)
 
 ## Files are somewhere else and URL cannot be constructed [^](#table-of-contents)
 In such case Base URL is not used and doesn't matter, make sure every filename is a link to where the file is downloaded (as described later). This also means that if the file link updates, the one in the database will need to be updated manually, which is not the goal of using SMAM.
+
+#### Examples
+* [AFK Manager](https://github.com/Phil25/SMAMDB/wiki/Example-Submissions#afk-manager-)
 
 # Inputting Files [^](#table-of-contents)
 A **File** is a combination of path and filename that effectively tell SMAM where to download and place a specific file constituting an addon. **Filename** may be treated in a different way depending on **Base URL**, it can for example refer to a post attachment, GitHub release file or be a whole valid URL on its own. Notes about **Files**:
