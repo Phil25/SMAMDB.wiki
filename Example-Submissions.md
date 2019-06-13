@@ -3,13 +3,13 @@
 # Table of contents
 name | defining case
 -|-
-[Advanced Infinite Ammo](#advanced-infinite-ammo-) | Standard distribution on AlliedModders
-[AFK Manager](#afk-manager-) | Each file uses their own download URL
-[Funcommands X](#funcommands-x-) | File name includes a dynamic part, also is an archive
-[TF2Attributes](#tf2attributes-) | Distribution on GitHub and own download URL
-[TF2Items](#tf2items-) | An archive that must be extracted at `(mod)/`
-[Thriller](#thriller-) | Standard distribution of multiple files on AlliedModders
-[Updater](#updater-) | Distributing file by constructing URL
+[Advanced Infinite Ammo](#advanced-infinite-ammo-) | Standard distribution on AlliedModders.
+[AFK Manager](#afk-manager-) | Each file uses their own download URL.
+[Funcommands X](#funcommands-x-) | File name includes a dynamic part, also is an archive.
+[TF2Attributes](#tf2attributes-) | Distribution on GitHub and own download URL.
+[TF2Items](#tf2items-) | An archive that must be extracted at `(mod)/`.
+[Thriller](#thriller-) | Standard distribution of multiple files on AlliedModders.
+[Updater](#updater-) | Distributing file by constructing URL.
 
 # Advanced Infinite Ammo [^](#table-of-contents)
 #### Base URL
