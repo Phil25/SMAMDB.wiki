@@ -3,11 +3,12 @@
 # Table of contents
 name | defining case
 -|-
-[Advanced Infinite Ammo](#advanced-infinite-ammo-) | Standard distribution on AlliedModders forums
+[Advanced Infinite Ammo](#advanced-infinite-ammo-) | Standard distribution on AlliedModders
 [AFK Manager](#afk-manager-) | Each file uses their own download URL
 [Funcommands X](#funcommands-x-) | File name includes a dynamic part, also is an archive
 [TF2Attributes](#tf2attributes-) | Distribution on GitHub and own download URL
 [TF2Items](#tf2items-) | An archive that must be extracted at `(mod)/`
+[Thriller](#thriller-) | Standard distribution of multiple files on AlliedModders
 
 # Advanced Infinite Ammo [^](#table-of-contents)
 #### Base URL
@@ -68,3 +69,15 @@ For GitHub distribution you should just define the download URL using githubuser
 ```
 #### Explanation
 Since SMAM can already recognize the limetech URL, it knows it expects a single archive file (that it finds on its own), so we can use `.*` to match anything. However, that archive contains directories that start at `(mod)/`. Since the path of **Files** is always relative to `(mod)/addons/sourcemod/`, it needs to go 2 directories up to properly extract the extension: `../../`.
+
+# Thriller [^](#table-of-contents)
+#### Base URL
+`https://forums.alliedmods.net/showpost.php?p=1590169`
+
+#### Files
+```
+plugins/;thriller.smx
+gamedata/;thriller.plugin.txt
+```
+#### Explanation
+TODO
