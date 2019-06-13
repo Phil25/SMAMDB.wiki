@@ -7,7 +7,7 @@ name | defining case
 [AFK Manager](#afk-manager-) | Each file uses their own download URL.
 [Funcommands X](#funcommands-x-) | File name includes a dynamic part, also is an archive.
 [TF2Attributes](#tf2attributes-) | Distribution on GitHub and own download URL.
-[TF2Items](#tf2items-) | An archive that must be extracted at `(mod)/`.
+[TF2Items](#tf2items-) | An archive that must be extracted at `(mod)/` level.
 [Thriller](#thriller-) | Standard distribution of multiple files on AlliedModders.
 [Updater](#updater-) | Distributing file by constructing URL.
 
