@@ -1,4 +1,4 @@
-> These examples will only exhibit **Base URL** and **Files**, as the rest is self explanatory. For detailed explanation, see [this page](https://github.com/Phil25/SMAMDB/wiki/Submitting-a-plugin-or-extension).
+> These examples will only outline **Base URL** and **Files**, as the rest is self explanatory. For detailed explanation, see [this page](https://github.com/Phil25/SMAMDB/wiki/Submitting-a-plugin-or-extension).
 
 # Table of contents
 name | defining case
