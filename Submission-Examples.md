@@ -7,6 +7,7 @@ name | defining case
 [AFK Manager](#afk-manager-) | Each file uses their own download URL
 [Funcommands X](#funcommands-x-) | File name includes a dynamic part, also is an archive
 [TF2Attributes](#tf2attributes-) | Distribution on GitHub and own download URL
+[TF2Items](#tf2items-) | An archive that must be extracted at `(mod)/`
 
 # Advanced Infinite Ammo [^](#table-of-contents)
 #### Base URL
@@ -56,3 +57,14 @@ gamedata/;https://raw.githubusercontent.com/FlaminSarge/tf2attributes/master/tf2
 ```
 #### Explanation
 For GitHub distribution you should just define the download URL using githubusercontent (like second file). What you cannot directly define is your custom attachments of the latest release (not specifying the release tag). The first file, _tf2attributes.smx_, is the file attached by the author at `https://github.com/FlaminSarge/tf2attributes/releases/latest`. The second file is a direct download link, it's downloaded as the last part of the URL, _tf2.attributes.txt_, and placed in the `(mod)/addons/sourcemod/gamedata/` directory.
+
+# TF2Items [^](#table-of-contents)
+#### Base URL
+`https://builds.limetech.io/?p=tf2items`
+
+#### Files
+```
+../../;.*
+```
+#### Explanation
+Since SMAM can already recognize the limetech URL, it knows it expects a single archive file (that it finds on its own), so we can use `.*` to match anything. However, that archive contains directories that start at `(mod)/`. Since the path of **Files** is always relative to `(mod)/addons/sourcemod/`, it needs to go 2 directories up to properly extract the extension: `../../`.
