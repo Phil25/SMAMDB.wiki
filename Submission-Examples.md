@@ -92,4 +92,4 @@ On the **Base URL** post, there are two attachments, _thriller.sp_ and _thriller
 plugins/;updater.smx
 ```
 #### Explanation
-Bitbucket isn't recognized by SMAM. However, it has a nice way of distributing files by simply defining them in **downloads** category of the repo. That way you can simply append the file name to the **Base URL** to get the download link, which is exactly what SMAM does in case of an unrecognized URL. _updater.smx_ is downloaded using `https://bitbucket.org/GoD_Tony/updater/downloads/updater.smx` and placed in `(mod)/addons/sourcemod/plugins/` directory.
+Bitbucket isn't recognized by SMAM. However, it has a nice way of distributing files by defining them in **downloads** category of the repo. That way you can simply append the file name to the **Base URL** to get the download link, which is exactly what SMAM does in case of an unrecognized URL. _updater.smx_ is downloaded using `https://bitbucket.org/GoD_Tony/updater/downloads/updater.smx` and placed in `(mod)/addons/sourcemod/plugins/` directory.
