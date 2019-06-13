@@ -11,6 +11,7 @@ Anyone can submit a request to have their plugin/extension added here **TODO**.
 	* [Files are somewhere else](#files-are-somewhere-else-)
 	* [Files are somewhere else and URL cannot be constructed](#files-are-somewhere-else-and-url-cannot-be-constructed-)
 * [Inputting Files](#inputting-files-)
+* [Examples](#examples-)
 
 # Selecting Base URL [^](#table-of-contents)
 **Base URL** is the URL that is automatically searched by SMAM for the specified files (unless the filename itself is a link).
@@ -52,3 +53,6 @@ A **File** is a combination of path and filename that effectively tell SMAM wher
 * May go up two directories at most (`../../` == `(mod)/`).
 * Archives are extracted preserving their inner directory structure.
 * Do not include directories.
+
+# Examples [^](#table-of-contents)
+If you're having troubles with anything, you can find examples for pretty much every edge case [here](https://github.com/Phil25/SMAMDB/wiki/Example-Submissions).
