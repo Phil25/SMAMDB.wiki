@@ -20,7 +20,7 @@ name | defining case
 plugins/;AdvancedInfiniteAmmo.smx
 ```
 #### Explanation
-_AdvancedInfiniteAmmo.smx_ is found as attachment in the post linked by **Base URL**. It's downloaded and placed in `(mod)/addons/sourcemod/plugins/` directory.
+_AdvancedInfiniteAmmo.smx_ is not an attachment in the post linked by **Base URL**, but _AdvancedInfiniteAmmo.**sp**_ is. Since there is no direct upload of the binary, it is assumed that it can be compiled on the forums (smx attachment takes precedence of sp if they are of same name). The binary is requested to compile, is downloaded and placed in `(mod)/addons/sourcemod/plugins/` directory, as defined by the path part of the file.
 
 # AFK Manager [^](#table-of-contents)
 #### Base URL
@@ -80,4 +80,4 @@ plugins/;thriller.smx
 gamedata/;thriller.plugin.txt
 ```
 #### Explanation
-On the **Base URL** post, there are two attachments, _thriller.smx_ and _thriller.plugin.txt_. First file specifies that it should be placed in `(mod)/addons/sourcemod/plugins/`, and the other in `(mod)/addons/sourcemod/gamedata`.
+On the **Base URL** post, there are two attachments, _thriller.sp_ and _thriller.plugin.txt_. First attachment is compiled and downloaded as _thriller.smx_, then placed in `(mod)/addons/sourcemod/plugins/`. The other is normally downloaded and placed in `(mod)/addons/sourcemod/gamedata/`.
