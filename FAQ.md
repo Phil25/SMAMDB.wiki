@@ -3,6 +3,8 @@
 * [I've made a plugin/extension, how can I submit it?](#ive-made-a-pluginextension-how-can-i-submit-it-)
 * [Is SMAM required to use SMAMDB?](#is-smam-required-to-use-smamdb-)
 * [How does SMAMDB provide SMAM with information?](#how-does-smamdb-provide-smam-with-information-)
+* [Which means of distributions does SMAM support?](#which-means-of-distributions-does-smam-support-)
+* [Which means of distributions does SMAM _NOT_ support?](#which-means-of-distributions-does-smam-not-support-)
 
 ***
 
@@ -23,3 +25,13 @@ SMAMDB is nothing more than the standard database of information for SMAM. Users
 
 ## How does SMAMDB provide SMAM with information? [^](table-of-contents)
 SMAM issues which addons it needs via a GET variable and expects to receive information in JSON format. The process and format itself is outlined here **TODO**.
+
+***
+
+## Which means of distributions does SMAM support? [^](#table-of-contents)
+TODO
+
+***
+
+## Which means of distributions does SMAM _NOT_ support? [^](#table-of-contents)
+TODO
