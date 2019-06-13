@@ -69,7 +69,7 @@ For GitHub distribution you should just define the download URL using githubuser
 ../../;.*
 ```
 #### Explanation
-Since SMAM can already recognize the limetech URL, it knows it expects a single archive file (that it finds on its own), so we can use `.*` to match anything. However, that archive contains directories that start at `(mod)/`. Since the path part of the file is always relative to `(mod)/addons/sourcemod/`, it needs to go 2 directories up to properly extract the extension: `../../`.
+Since SMAM can already recognize the limetech URL, it knows to expect a single archive file (that it knows how to find on its own), so we can use `.*` to match anything. However, that archive contains a directory structure which must be extracted at `(mod)/` level. Since the path part of the file is always relative to `(mod)/addons/sourcemod/`, it needs to go 2 directories up to properly extract the extension: `../../`.
 
 # Thriller [^](#table-of-contents)
 #### Base URL
