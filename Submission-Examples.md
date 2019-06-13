@@ -68,7 +68,7 @@ For GitHub distribution you should just define the download URL using githubuser
 ../../;.*
 ```
 #### Explanation
-Since SMAM can already recognize the limetech URL, it knows it expects a single archive file (that it finds on its own), so we can use `.*` to match anything. However, that archive contains directories that start at `(mod)/`. Since the path of **Files** is always relative to `(mod)/addons/sourcemod/`, it needs to go 2 directories up to properly extract the extension: `../../`.
+Since SMAM can already recognize the limetech URL, it knows it expects a single archive file (that it finds on its own), so we can use `.*` to match anything. However, that archive contains directories that start at `(mod)/`. Since the path part of the file is always relative to `(mod)/addons/sourcemod/`, it needs to go 2 directories up to properly extract the extension: `../../`.
 
 # Thriller [^](#table-of-contents)
 #### Base URL
@@ -80,4 +80,4 @@ plugins/;thriller.smx
 gamedata/;thriller.plugin.txt
 ```
 #### Explanation
-TODO
+On the **Base URL** post, there are two attachments, _thriller.smx_ and _thriller.plugin.txt_. First file specifies that it should be placed in `(mod)/addons/sourcemod/plugins/`, and the other in `(mod)/addons/sourcemod/gamedata`.
