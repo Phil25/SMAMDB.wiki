@@ -9,6 +9,7 @@ name | defining case
 [TF2Attributes](#tf2attributes-) | Distribution on GitHub and own download URL
 [TF2Items](#tf2items-) | An archive that must be extracted at `(mod)/`
 [Thriller](#thriller-) | Standard distribution of multiple files on AlliedModders
+[Updater](#updater-) | Distributing file by constructing URL
 
 # Advanced Infinite Ammo [^](#table-of-contents)
 #### Base URL
@@ -81,3 +82,14 @@ gamedata/;thriller.plugin.txt
 ```
 #### Explanation
 On the **Base URL** post, there are two attachments, _thriller.sp_ and _thriller.plugin.txt_. First attachment is compiled and downloaded as _thriller.smx_, then placed in `(mod)/addons/sourcemod/plugins/`. The other is normally downloaded and placed in `(mod)/addons/sourcemod/gamedata/`.
+
+# Updater [^](#table-of-contents)
+#### Base URL
+`https://bitbucket.org/GoD_Tony/updater/downloads/`
+
+#### Files
+```
+plugins/;updater.smx
+```
+#### Explanation
+Bitbucket isn't recognized by SMAM. However, it has a nice way of distributing files by simply defining them in **downloads** category of the repo. That way you can simply append the file name to the **Base URL** to get the download link, which is exactly what SMAM does in case of an unrecognized URL. _updater.smx_ is downloaded using `https://bitbucket.org/GoD_Tony/updater/downloads/updater.smx` and placed in `(mod)/addons/sourcemod/plugins/` directory.
