@@ -5,6 +5,7 @@
 Anyone can submit a request to have their plugin/extension added here **TODO**.
 
 # Table of Contents
+* [Required information](#required-information-)
 * [Selecting Base URL](#selecting-base-url-)
 	* [Files are on AlliedModders](#files-are-on-alliedmodders-)
 	* [Files are on GitHub](#files-are-on-github-)
@@ -12,6 +13,17 @@ Anyone can submit a request to have their plugin/extension added here **TODO**.
 	* [Files are somewhere else and URL cannot be constructed](#files-are-somewhere-else-and-url-cannot-be-constructed-)
 * [Inputting Files](#inputting-files-)
 * [Examples](#examples-)
+
+# Required Information [^](#table-of-contents)
+SMAMDB requires the following information about a plugin. Most of it is for browsing purposes:
+
+field | description | required for
+-|-|-
+ID | unique, case insensitive name of the addon | search & install
+Author | Person who's put their sweat and tears into bringing this addon to life | search
+Plugin ID | AlliedMods' forum plugin ID; `0` - unknown; `-1` - extension | search
+[Base URL](#selecting-base-url-) | URL associated with the addon | install
+[Files](#inputting-files-) | Paths and filenames constituting the addon | install
 
 # Selecting Base URL [^](#table-of-contents)
 **Base URL** is the URL that is automatically searched by SMAM for the specified files (unless the filename itself is a link). SMAM can search for files through AlliedModders posts and GitHub releases, and uses generic ways to find files on other websites.
