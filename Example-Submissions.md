@@ -58,7 +58,7 @@ plugins/;tf2attributes.smx
 gamedata/;https://raw.githubusercontent.com/FlaminSarge/tf2attributes/master/tf2.attributes.txt
 ```
 #### Explanation
-For GitHub distribution you should just define the download URL using githubusercontent (like second file). What you cannot directly define is your custom attachments of the latest release (not specifying the release tag). The first file, _tf2attributes.smx_, is the file attached by the author at `https://github.com/FlaminSarge/tf2attributes/releases/latest`. It's downloaded and placed in the `(mod)/addons/sourcemod/plugins/` directory. The second file is a direct download link, it's downloaded as the last part of the URL, _tf2.attributes.txt_, and placed in the `(mod)/addons/sourcemod/gamedata/` directory.
+For GitHub distribution you should just define the download URL using githubusercontent (see 2nd file). What you cannot directly define is your custom attachments of the latest release (not specifying the release tag). The first file, _tf2attributes.smx_, is the file attached by the author at `https://github.com/FlaminSarge/tf2attributes/releases/latest`. It's downloaded and placed in the `(mod)/addons/sourcemod/plugins/` directory. The second file is a direct download link, it's downloaded as the last part of the URL, _tf2.attributes.txt_, and placed in the `(mod)/addons/sourcemod/gamedata/` directory.
 
 # TF2Items [^](#table-of-contents)
 #### Base URL
