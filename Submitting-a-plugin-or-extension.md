@@ -26,10 +26,10 @@ Plugin ID | AlliedMods' forum plugin ID; `0` - unknown; `-1` - extension | searc
 [Files](#inputting-files-) | Paths and filenames constituting the addon | install
 
 # Selecting Base URL [^](#table-of-contents)
-**Base URL** is the URL that is automatically searched by SMAM for the specified files (unless the filename itself is a link). SMAM can search for files through AlliedModders posts and GitHub releases, and uses generic ways to find files on other websites.
+**Base URL** is the URL that is automatically searched by SMAM for the specified files. SMAM can search for files through AlliedModders posts and GitHub releases, and uses generic ways to find files on other websites.
 
 ## Files are on AlliedModders [^](#table-of-contents)
-Use the forum post URL only, it's smaller than the whole thread (though a thread works too). To get the post URL only, go to the OP post and look for the "#1" in the very top right corner. You can strip the URL of unnecessary parameters.
+Use the URL of a single post containing the attachments, it's smaller than the whole thread (though a thread works too). To get the URL of the OP post, look for the "#1" in the very top right corner of it. You can strip the URL of unnecessary parameters.
 
 #### Examples
 * [Advanced Infinite Ammo](https://github.com/Phil25/SMAMDB/wiki/Example-Submissions#advanced-infinite-ammo-)
