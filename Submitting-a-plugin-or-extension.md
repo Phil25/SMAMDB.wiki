@@ -15,7 +15,7 @@ Anyone can submit a request to have their plugin/extension added here **TODO**.
 * [Examples](#examples-)
 
 # Required Information [^](#table-of-contents)
-SMAMDB requires the following information about a plugin. Most of it is for browsing purposes:
+SMAMDB requires the following information about an addon:
 
 field | description | required for
 -|-|-
