@@ -71,6 +71,8 @@ For GitHub distribution you should just define the download URL using githubuser
 #### Explanation
 Since SMAM can already recognize the limetech URL, it knows to expect a single archive file (that it knows how to find on its own), so we can use `.*` to match anything. However, that archive contains a directory structure which must be extracted at `(mod)/` level. Since the path part of the file is always relative to `(mod)/addons/sourcemod/`, it needs to go 2 directories up to properly extract the extension: `../../`.
 
+Keep in mind that you can go only 2 directories up. Going further than that (`../../../`, etc) will cause an error during installation.
+
 # Thriller [^](#table-of-contents)
 #### Base URL
 `https://forums.alliedmods.net/showpost.php?p=1590169`
