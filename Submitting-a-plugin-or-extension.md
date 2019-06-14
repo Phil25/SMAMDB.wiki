@@ -19,8 +19,8 @@ SMAMDB requires the following information about an addon:
 
 field | description | required for
 -|-|-
-ID | unique, case insensitive name of the addon | search & install
-Author | Person who's put their sweat and tears into bringing this addon to life | search
+ID | Unique, case insensitive name of the addon | search & install
+Author | The brave developer who's brought this idea to life | search
 Plugin ID | AlliedMods' forum plugin ID; `0` - unknown; `-1` - extension | search
 [Base URL](#selecting-base-url-) | URL associated with the addon | install
 [Files](#inputting-files-) | Paths and filenames constituting the addon | install
