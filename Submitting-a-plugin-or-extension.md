@@ -5,7 +5,7 @@
 Anyone can submit an appeal to have their plugin/extension added [here](https://smamdb.net/interface/).
 
 # Table of Contents
-* [Required information](#required-information-)
+* [Form overview](#form-overview-)
 * [Selecting Base URL](#selecting-base-url-)
 	* [Files are on AlliedModders](#files-are-on-alliedmodders-)
 	* [Files are on GitHub](#files-are-on-github-)
@@ -14,16 +14,18 @@ Anyone can submit an appeal to have their plugin/extension added [here](https://
 * [Inputting Files](#inputting-files-)
 * [Examples](#examples-)
 
-# Required Information [^](#table-of-contents)
-SMAMDB requires the following information about an addon:
-
+# Form Overview [^](#table-of-contents)
 field | description | required for
 -|-|-
-ID | Unique, case insensitive name of the addon | search & install
+Name (ID) | Unique, case insensitive name of the addon | search & install
 Author | The brave developer who's brought this idea to life | search
+Description | Quick rundown of what the addon is about | search
+Category | Same as AlliedModders plugin categories | search
 Plugin ID | AlliedMods' forum plugin ID; `0` - unknown; `-1` - extension | search
 [Base URL](#selecting-base-url-) | URL associated with the addon | install
 [Files](#inputting-files-) | Paths and filenames constituting the addon | install
+Games | Which games the addon works for, if not all | search
+Dependencies | Other addons installed alongside | install
 
 # Selecting Base URL [^](#table-of-contents)
 **Base URL** is the URL that is automatically searched by SMAM for the specified files. SMAM can search for files through AlliedModders posts and GitHub releases, and uses generic ways to find files on other websites.
